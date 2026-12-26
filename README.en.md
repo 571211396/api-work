@@ -11,6 +11,16 @@ Only edit calc.py. Run verify.py and report the failure, fix, checks and token u
 
 The skill disables implicit invocation. It leaves the existing Codex sign-in in place and uses the Codex CLI only for local sandboxing. This is an independent community project. The skill instructions, diagnostics and model reports are in Chinese.
 
+## Worked example · Seven days of battery dispatch
+
+[Read the walkthrough](examples/battery-dispatch/README.en.md) · [Inspect the 672-interval schedule](examples/battery-dispatch/schedule.csv)
+
+The model wrote a solver from scratch. The legacy meter failed 23 of 40 small cases. Two unit corrections brought failures to zero, and an independent HiGHS solve confirmed the weekly optimum. The original eight API rounds took 267.566 seconds end to end and cost an estimated US$0.8809.
+
+From the root of the `main` branch, run `python -I -B examples/battery-dispatch/replay.py` for a key-free offline replay.
+
+[![Day 3 of the synthetic week. Peak import falls from 80 to 62 kW.](examples/battery-dispatch/dispatch.png)](examples/battery-dispatch/README.en.md)
+
 ## Install on Windows
 
 Use Windows 11 with [Microsoft Execution Containers (MXC)](https://developers.openai.com/codex/windows/), the official Codex CLI and Python 3.10+ with Tk. Tested on Python 3.12 and Codex CLI 0.171.0. No pip dependencies are required.

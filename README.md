@@ -11,6 +11,16 @@ $api-work 在独立副本里修复 calc.py 的计算错误。只允许修改 cal
 
 技能关闭了隐式调用。每次委派结束后进程退出，保留原有 Codex 登录状态。脚本直接向 [Responses API](https://developers.openai.com/api/docs/guides/function-calling) 发请求，Codex CLI 仅用于本机沙箱。项目由社区独立维护，交互和报告默认使用中文。
 
+## 公开演示 · 一周储能调度
+
+[查看完整过程、报错与费用](examples/battery-dispatch/README.md) · [下载 672 段调度表](examples/battery-dispatch/schedule.csv)
+
+模型从零实现调度求解器。旧计量模块让 40 组小算例中的 23 组未通过，修复两处换算后全部通过。独立 HiGHS 求解器得到相同最优费用。原始委派耗时 267.566 秒，8 轮请求估算为 0.8809 美元。
+
+在本仓库 `main` 分支根目录运行 `python -I -B examples/battery-dispatch/replay.py` 即可离线复现。无需密钥。
+
+[![合成工厂第三天负荷与储能库存，峰值购电功率从 80 降至 62 kW](examples/battery-dispatch/dispatch.png)](examples/battery-dispatch/README.md)
+
 ## 安装
 
 需要支持 [Microsoft Execution Containers（MXC）的 Windows 11](https://developers.openai.com/codex/windows/)、官方 Codex CLI、带 Tk 的 Python 3.10+ 和可用的 OpenAI API 密钥。脚本只依赖 Python 标准库。已在 Python 3.12 和 Codex CLI 0.171.0 上验证。

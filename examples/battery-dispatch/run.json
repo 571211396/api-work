@@ -1,0 +1,139 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "max",
+  "service_tier": "default",
+  "store": false,
+  "elapsed_s": 267.566,
+  "rounds": [
+    {
+      "input_tokens": 878,
+      "output_tokens": 83,
+      "reasoning_tokens": 62,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "response_s": 3.924,
+      "tool": "read_file",
+      "file": "dispatch.py",
+      "tool_end_s": 3.948
+    },
+    {
+      "input_tokens": 982,
+      "output_tokens": 19,
+      "reasoning_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "response_s": 6.84,
+      "tool": "read_file",
+      "file": "meter.py",
+      "tool_end_s": 6.847
+    },
+    {
+      "input_tokens": 1095,
+      "output_tokens": 14738,
+      "reasoning_tokens": 13315,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "response_s": 235.896,
+      "tool": "edit_file",
+      "file": "dispatch.py",
+      "tool_end_s": 235.907
+    },
+    {
+      "input_tokens": 15851,
+      "output_tokens": 29,
+      "reasoning_tokens": 13,
+      "cached_tokens": 0,
+      "cache_write_tokens": 15751,
+      "response_s": 238.517,
+      "tool": "run_check",
+      "file": null,
+      "tool_end_s": 239.146
+    },
+    {
+      "input_tokens": 16255,
+      "output_tokens": 187,
+      "reasoning_tokens": 69,
+      "cached_tokens": 15751,
+      "cache_write_tokens": 404,
+      "response_s": 242.98,
+      "tool": "read_file",
+      "file": "meter.py",
+      "tool_end_s": 242.986
+    },
+    {
+      "input_tokens": 16536,
+      "output_tokens": 91,
+      "reasoning_tokens": 11,
+      "cached_tokens": 16155,
+      "cache_write_tokens": 281,
+      "response_s": 245.667,
+      "tool": "edit_file",
+      "file": "meter.py",
+      "tool_end_s": 245.677
+    },
+    {
+      "input_tokens": 16645,
+      "output_tokens": 14,
+      "reasoning_tokens": 0,
+      "cached_tokens": 16436,
+      "cache_write_tokens": 109,
+      "response_s": 247.531,
+      "tool": "run_check",
+      "file": null,
+      "tool_end_s": 248.145
+    },
+    {
+      "input_tokens": 16756,
+      "output_tokens": 1358,
+      "reasoning_tokens": 653,
+      "cached_tokens": 16545,
+      "cache_write_tokens": 111,
+      "response_s": 266.592
+    }
+  ],
+  "checks": [
+    {
+      "cases": 40,
+      "feasible": 25,
+      "wrong": 23,
+      "seconds": 0.345,
+      "exit_code": 7,
+      "reported_micro": 5305387000,
+      "repriced_micro": 5500512000
+    },
+    {
+      "cases": 40,
+      "feasible": 25,
+      "wrong": 0,
+      "seconds": 0.3248,
+      "exit_code": 0,
+      "reported_micro": 5500512000
+    }
+  ],
+  "reference": {
+    "variables": 2017,
+    "rows": 1344,
+    "mip_gap": 0.0,
+    "optimal_micro": 5500512000,
+    "bound_micro": 5500512000,
+    "peak_kw": 62.0,
+    "seconds": 0.0806
+  },
+  "bill": {
+    "intervals": 672,
+    "energy_micro": 5259320000,
+    "wear_micro": 24192000,
+    "demand_micro": 217000000,
+    "total_micro": 5500512000,
+    "peak_kw": 62.0,
+    "idle_micro": 5877000000,
+    "terminal_stock": 20
+  },
+  "usd_per_million": {
+    "ordinary": 8,
+    "cache_write_30m": 10,
+    "cached": 0.4,
+    "output": 40
+  },
+  "estimated_usd": "0.8809148"
+}
