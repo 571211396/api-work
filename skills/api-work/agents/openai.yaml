@@ -1,0 +1,8 @@
+interface:
+  display_name: API Work · 单次委派
+  short_description: 点名后用 Responses API 改代码、调用本机计算并核验结果
+  default_prompt: $api-work 按当前项目要求完成指定工作，运行测试并报告可核验的结果。
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: false

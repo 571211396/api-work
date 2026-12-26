@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.dpapi
+*.pem
+*.key
+*.pfx
+*.log
+*.jsonl
+auth.json
+result.json
+audit.json
+receipts.json
+brief.txt
+*.zip
